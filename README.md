@@ -14,7 +14,7 @@ We will not build that full agent immediately. We will first learn the small pie
 
 ## Current Status
 
-Setup stage. The first development task is Phase 0: a small .NET app that sends one prompt to the OpenAI API and prints the response.
+Phase 0 is the current implementation: a small .NET console app sends one prompt to the OpenAI API and prints the response.
 
 ## Recommended Flow
 
@@ -38,9 +38,18 @@ EnterpriseAIAssistant/
     enter-dev-shell.ps1
     start-codex-safe.ps1
   src/
+    Phase0.SimpleAiCall/
 ```
 
 ## Important Safety Note
 
 Do not store API keys in source code. Use environment variables or local secret storage.
 
+## Phase 0 Run Command
+
+Set the API key in your local terminal, then run the console app:
+
+```powershell
+$env:OPENAI_API_KEY = "your_api_key_here"
+.\scripts\dotnet-local.cmd run --project .\src\Phase0.SimpleAiCall -- "What is AI? Explain it in 3 beginner-friendly sentences."
+```

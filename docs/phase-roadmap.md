@@ -11,6 +11,13 @@ Build:
 - Send one prompt to the OpenAI API.
 - Print the response.
 
+Current implementation:
+
+- Console app: `src/Phase0.SimpleAiCall`.
+- Secret source: `OPENAI_API_KEY` environment variable.
+- API shape: one HTTP POST request to OpenAI, then print the returned text.
+- No chat UI, memory, tools, database, email, or enterprise integrations yet.
+
 Learn:
 
 - API keys.
@@ -24,6 +31,13 @@ Done when:
 - You can run the app locally.
 - You can ask "What is AI?" and see an AI answer.
 - You can explain the request flow in interviews.
+
+Interview explanation:
+
+- The app reads a prompt from the command line.
+- It reads the OpenAI API key from the local environment.
+- It sends JSON to the OpenAI API over HTTPS.
+- It reads `output_text` from the JSON response and prints it.
 
 ## Phase 1: Simple Backend Chat Endpoint
 
@@ -121,4 +135,3 @@ Add only after the foundation is strong:
 - Microsoft Graph.
 - Streaming responses.
 - Real email sending.
-
